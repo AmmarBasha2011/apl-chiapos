@@ -1,0 +1,20 @@
+{
+  "name": "chiapos",
+  "package": "chiapos",
+  "version": "1.0.0",
+  "title": "مكتبة chiapos — مكتبة chiapos للغة APL للغة APL",
+  "description": "مكتبة chiapos للغة APL. كلمات عربية للغة APL تلف حزمة chiapos.",
+  "entry": "chiapos_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chiapos"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chiapos"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chiapos"
+}
